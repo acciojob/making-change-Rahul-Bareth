@@ -5,10 +5,10 @@ const makeChange = (c) => {
 	c = c % 25;
 
    const d = Math.floor(c / 10);
-	c = c % 10%;
+	c = c % 10;
 
 	const n = Math.floor(c / 5);
-	c = c % 5%;
+	c = c % 5;
 
 	const p = c;
 
